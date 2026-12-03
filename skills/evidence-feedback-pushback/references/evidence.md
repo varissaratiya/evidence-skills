@@ -1,0 +1,21 @@
+# Evidence: feedback and pushback
+
+Ratings: STRONG, MODERATE, MIXED, WEAK, PRACTICE.
+
+## Studies
+
+1. **Kluger and DeNisi (1996).** Psychological Bulletin 119(2): "The effects of feedback interventions on performance". DOI: 10.1037/0033-2909.119.2.254 . Design: historical review and meta-analysis. I verified the bibliographic record via Crossref and read the description in Wisniewski et al. 2019: 131 studies, over 12,000 participants, average effect 0.38, about one third of effects negative. I could not read the original abstract, so I make no claim here about why feedback sometimes hurt. Rating: STRONG (for the one-third negative finding).
+2. **Wisniewski, Zierer, Hattie (2019).** Frontiers in Psychology 10: 3087, "The Power of Feedback Revisited". DOI: 10.3389/fpsyg.2019.03087 . Design: meta-analysis, 435 studies, 994 effect sizes, over 61,000 participants. Found: d = 0.48, wide heterogeneity, content of feedback matters, larger for cognitive and motor outcomes. Educational settings. Rating: STRONG.
+3. **Yeager and 8 co-authors (2014).** Journal of Experimental Psychology: General 143(2): "Breaking the cycle of mistrust". PMID 23937186. Design: three double-blind randomised field experiments in schools. Found: framing critical feedback as high standards plus belief in the student increased revisions, improved draft quality, and attributional retraining raised grades, especially for students with more mistrust. Sample sizes not in the record. Rating: MODERATE.
+4. **Brett and Atwater (2001).** Journal of Applied Psychology 86(5): "360 degree feedback". Design: ratings and reactions in a development programme. Found: less favourable ratings brought more negative reactions, lower perceived accuracy, lower perceived usefulness; the authors question the idea that negative feedback motivates change. Rating: MODERATE.
+5. **Parkes, Abercrombie, McCarty (2013).** Advances in Health Sciences Education 18(3): "Feedback sandwiches affect perceptions but not performance". PMID 22581568. Design: two studies, N = 20 and N = 350 medical students. Found: students believed sandwiches helped; no evidence of better performance. Rating: MODERATE (honest null in one setting).
+6. **Brown, Sokal, Friedman (2013).** American Psychologist 68(9): "The complex dynamics of wishful thinking: the critical positivity ratio". Critical commentary. Found: the claimed ratio of 2.9013 lacks theoretical and empirical basis. Rating for the ratio claim: WEAK.
+7. **Lundahl, Moleni, Burke, Butters, Tollefson, Butler, Rollnick (2013).** Patient Education and Counseling 93(2): "Motivational interviewing in medical care settings". DOI: 10.1016/j.pec.2013.07.012 . Design: meta-analysis, 48 randomised trials, 9,618 participants. Found: odds ratio 1.55, modest but consistent. Medical settings. Rating: MODERATE.
+
+## Open questions
+- Does wise feedback work with adult colleagues? Not tested in what I read.
+- What wording best receives criticism? Not found.
+- Do reactance-reducing techniques work outside health messages? Rains 2013 (Human Communication Research, doi 10.1111/j.1468-2958.2012.01443.x) exists; record verified, abstract not read, so not used.
+
+## Search notes
+Web search unavailable. Used Crossref, Europe PMC, Frontiers full text. Not verified: Cohen, Steele, Ross 1999 on the mentor's dilemma; Oreg and colleagues 2011 review of resistance to change; Itzchakov listening studies; Carpenter on "But you are free". Fredrickson's positivity ratio is also criticised; Gottman's 5 to 1 ratio is separate and I did not verify it.
