@@ -1,4 +1,4 @@
-# evidence-skills
+# evidence-skills: research-backed Claude Code skills for negotiation, pricing and hard conversations
 
 **Advice you can check.** 31 Claude Code skills for negotiating, pricing, hard conversations, pitching and interviews. Every tip shows the research behind it, rates how strong that research is, and tells you which popular tips don't hold up.
 
