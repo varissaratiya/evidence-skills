@@ -1,5 +1,13 @@
 # Evidence: Referrals And Testimonials
 
+## In plain words
+
+- Referred customers were worth more in bank data: higher margins and lower churn, which the authors link to better matching and social enrichment. This is one industry, not a law.
+- Reviews move sales, and negative ones weigh more than positive ones. Bad publicity can even help products few people know.
+- Early positive ratings snowball, so displayed ratings are not independent opinions.
+- Fake reviews are common: about 16 percent of restaurant reviews on one platform were filtered as suspicious. Independents and weaker reputations were more at risk.
+- "Most people do this" messages work in some tests, fail to replicate in others, and can backfire. There is no solid evidence on testimonial formats. Evidence is moderate overall.
+
 Every entry was found by web search; abstracts and summaries were read, full text was not reached for most.
 
 ## Studies

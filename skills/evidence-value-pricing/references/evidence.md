@@ -1,5 +1,12 @@
 # Evidence: value pricing and price talks
 
+## In plain words
+- Anchoring (a first number pulling later judgments toward it) is the best-supported finding. Anchoring held up in a big replication project, and first offers helped whoever made them in a large pooled study.
+- Very ambitious first offers get better deals on average but also cause more failed talks and less happy buyers.
+- Random, unrelated numbers do not reliably set what people will pay. Replications found weak or no effects.
+- Precise numbers, prices just under a round number, and fees shown late all change behaviour in tests. Most tests used amateurs, consumers or one market, so they may not carry to business deals.
+- Pay-what-you-want and value-based quoting have thin or no evidence for services and business buyers.
+
 Rating key as in the build spec. Verification was by abstracts, repository pages and publisher records.
 
 ## Studies

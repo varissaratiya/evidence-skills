@@ -1,5 +1,13 @@
 # Evidence: Reading People
 
+## In plain words
+
+- People spot lies only slightly better than chance: about 54% correct across more than 24,000 judges.
+- The main problem is that the signs of lying are faint. Judges do not mostly pick the wrong signs.
+- Gaze, fidgeting and very brief facial flashes are weak or unreliable clues, and published effects may be inflated.
+- Asking for more detail showed gains in a meta-analysis, but a re-analysis found the advantage much smaller than first claimed. Checking claims against documents is practice advice, not a tested result.
+- People who know someone well rate their personality more accurately, and polygraph accuracy is overstated for real-world use. Most studies are lab lies told by students.
+
 Format: authors, year, venue, short title, link, design, finding, rating.
 
 1. Bond and DePaulo, 2006, Personality and Social Psychology Review, "Accuracy of deception judgments". https://pubmed.ncbi.nlm.nih.gov/16859438/ (doi 10.1207/s15327957pspr1003_2). Meta-analysis, 206 documents, 24,483 judges. Average 54% correct; 47% of lies and 61% of truths classified correctly; audible lies judged better than visible ones. **STRONG.**

@@ -1,5 +1,12 @@
 # Evidence: Sponsorship And Funding Asks
 
+## In plain words
+- A match offer raised response and money per letter in a large mail experiment. A bigger ratio than 1:1 added nothing. This is from one charity and past donors.
+- Adding a line like "even a small amount helps" raised the share of people who agreed. Nobody is sure why.
+- Telling one person's story, instead of numbers, helps only a little on average. A preregistered repeat of the classic study, using hypothetical donations, reportedly found no effect (not confirmed here).
+- Door-to-door asks partly work through social pressure. Letting people opt out cut small gifts.
+- Nothing here tests business sponsorship proposals. The evidence is about charity donors.
+
 Found by web search; abstracts and summaries read, full text mostly not reached.
 
 ## Studies

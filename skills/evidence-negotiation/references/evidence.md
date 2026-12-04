@@ -1,5 +1,13 @@
 # Evidence: negotiation
 
+## In plain words
+
+- Making the first offer helps on money issues, and an ambitious but reasoned offer helps more. The cost is more failed talks and less satisfied recipients.
+- Sharing information, asking questions and trading across several issues lead to better joint results.
+- Cooperative motives and trust help, but trust works only under certain conditions.
+- Anger, silence and deadlines have some support from lab experiments, mostly with students, and the effects depend on conditions.
+- Mirroring and "labelling feelings" have little or no direct test in negotiation. Evidence is strongest for first offers and cooperative motives, and weaker for the rest.
+
 Rating key as in the build spec. Sources verified by abstract, repository or publisher record; full texts mostly not opened.
 
 ## Studies

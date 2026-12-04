@@ -1,5 +1,13 @@
 # Evidence: following up
 
+## In plain words
+
+- A reminder gives a modest nudge to people who already meant to act. In one trial the best text said the slot was reserved for the patient, and in another a prompt to write down a date and time raised flu vaccination.
+- Gains are smaller in real use than in published papers: about 1.4 points at scale against 8.7 in journals.
+- Extra reminders add less than the first, and can raise unsubscribes. In one field experiment, simple reminders beat ones with extra information.
+- Pushy, freedom-threatening wording raises anger and pushback.
+- No study gives a best number of follow-ups, a best reply time or a best script for cold outreach. Most studies are about health, saving and gym visits.
+
 Ratings: STRONG, MODERATE, MIXED, WEAK, PRACTICE.
 
 ## Studies

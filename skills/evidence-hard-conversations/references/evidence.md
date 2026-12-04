@@ -1,5 +1,13 @@
 # Evidence: hard conversations
 
+## In plain words
+
+- Reframing a situation before a tense talk manages emotion better than pushing the feeling down. Most of this evidence comes from lab studies.
+- Hearing someone's voice makes a disagreeing person seem more thoughtful than reading their words, and people overestimate how clearly email shows tone.
+- Apology, and the other person's view of your intent, are among the strongest links to forgiveness. These findings show links, not proof of cause.
+- Conflict of any kind goes with worse team results, and task conflict hurts less when it stays separate from personal conflict.
+- Named methods rest on thin evidence: nonviolent communication is low in certainty, SPIKES has little outcome evidence, and Gottman work predicts divorce but does not test his techniques as treatment.
+
 Ratings: STRONG, MODERATE, MIXED, WEAK, PRACTICE.
 
 ## Studies

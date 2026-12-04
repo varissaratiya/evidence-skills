@@ -1,5 +1,13 @@
 # Evidence: Networking
 
+## In plain words
+
+- People expect chats with strangers to go worse than they do, and they expect to be liked less than they are.
+- Deeper conversations feel less awkward and happier than people predict.
+- Moderately weak ties (acquaintances) helped job moves most in large LinkedIn tests. In a Facebook study, stronger ties were worth more per tie.
+- Networking was linked to higher pay and pay growth in one three-year study.
+- Overall the evidence is moderate: many studies use students or survey links that cannot prove cause.
+
 Found by web search; abstracts and summaries read, full text mostly not reached.
 
 ## Studies

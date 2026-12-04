@@ -1,5 +1,13 @@
 # Evidence: risk reversal
 
+## In plain words
+
+- A pooled analysis of 21 papers found that lenient return policies raise purchases more than they raise returns. Which part of the policy is lenient matters.
+- In experiments, warranties were read as a signal of quality and lowered perceived risk. Most of this comes from lab experiments and single-firm data.
+- Free trials can win subscribers, but a disappointing trial can lose a prospect for good. In one large field test, shorter trials did better on average.
+- "Losses hurt twice as much as gains" is an average from a pooled analysis of 607 estimates, and a critical review contests it.
+- There is no field trial of guarantees on conversion and no solid data on return abuse. Evidence is moderate for the reasons guarantees work, weak for exact numbers.
+
 Ratings: STRONG, MODERATE, MIXED, WEAK, PRACTICE.
 
 ## Studies

@@ -1,5 +1,13 @@
 # Evidence: Persuasive Writing
 
+## In plain words
+
+- Gain versus loss wording makes a tiny difference or none, and a large 84-country test found loss wording mainly raised anxiety.
+- Making the action simple and visible (simpler forms and letters) raised take-up in big government trials, though those trials changed several things at once.
+- Claims that fancy words or hard fonts change judgment are weak, and one font effect failed when pooled studies retested it.
+- Published nudge effects are much larger than the same teams' own trials, so expect smaller gains than case studies claim.
+- Planning prompts and putting a name in a subject line help a little. No peer-reviewed trial was found on message length, urgency or button wording.
+
 Every entry was found by web search or fetch and at least the abstract or an authoritative summary was read. Where only a summary was seen, it is noted.
 
 ## Studies

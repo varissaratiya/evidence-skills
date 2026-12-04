@@ -1,5 +1,13 @@
 # Evidence: presence and status
 
+## In plain words
+
+- People gain influence by dominance or by prestige (sharing real expertise). Both work, but only prestige earns liking.
+- Confident people are rated as more competent, even without extra ability. Confident people who turn out wrong lose the most credibility.
+- Power posing (changing hormones or risk taking by posing) failed in replications. A meta-analysis found evidence only for felt power, which is self-reported.
+- Lower-pitched voices were picked as leaders in lab votes, but those studies used short clips.
+- Evidence is moderate on status and confidence, and weak on posture and hormone claims.
+
 Ratings: STRONG, MODERATE, MIXED, WEAK, PRACTICE.
 
 ## Studies

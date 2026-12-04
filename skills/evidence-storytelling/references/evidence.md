@@ -1,5 +1,12 @@
 # Evidence: Storytelling
 
+## In plain words
+- People understand and remember stories better than essays. This finding is rated STRONG.
+- Stories also change beliefs, attitudes and actions, but only a little.
+- Stories do not always beat numbers. Numbers did better on beliefs and attitudes, stories on intentions. Stories won when emotions ran high, numbers when they ran low.
+- The idea that one named victim raises giving is weak. A careful re-analysis and a repeat of the classic study found almost no effect.
+- Little is known about how long story effects last. The catchy "22 times more memorable" figure has no source.
+
 Every entry was found by web search or fetch and at least the abstract or an authoritative summary was read. Where only a summary was seen, it is noted.
 
 ## Studies

@@ -1,5 +1,13 @@
 # Evidence: Buyer Types And Decision Styles
 
+## In plain words
+
+- Tailoring a message to personality gives a small gain at best, and results vary a lot between studies.
+- Matching the situation and the person's goals worked better than matching a personality score.
+- Of the personality models, the Big Five has the best support, and conscientiousness links most to job performance, though modestly.
+- MBTI has weak evidence. For DISC, no independent peer-reviewed check was found.
+- The strongest field results come from online ads, so they may not carry over to high-stakes B2B buying.
+
 1. Matz, Kosinski, Nave and Stillwell, 2017, PNAS, "Psychological targeting as an effective approach to digital mass persuasion". https://pubmed.ncbi.nlm.nih.gov/29133409/ (doi 10.1073/pnas.1710966114). Three Facebook ad field experiments reaching over 3.5 million people. Ads matched to extraversion or openness got up to 40% more clicks and up to 50% more purchases than mismatched or generic. Authors flag exploitation risk. **MODERATE** (field, but small per-person effects, ads only).
 2. Hirsh, Kang and Bodenhausen, 2012, Psychological Science 23(6), "Personalized persuasion". doi 10.1177/0956797611436349. Survey of 324 people rating five cell-phone ads each aimed at one Big Five trait. Aligned ads rated more effective. Measures perceived persuasiveness, not purchasing. **MODERATE** (single survey).
 3. Joyal-Desmarais et al., 2022, Psychological Bulletin 148(7-8), "Appealing to motivation to change attitudes, intentions and behavior". doi 10.1037/bul0000377. Preregistered meta-analysis, 702 experiments. Positive pooled matching effect (about r = .20 per a summary of the abstract), meaningful heterogeneity; matching to contextual factors larger than to individual differences. **MODERATE.**

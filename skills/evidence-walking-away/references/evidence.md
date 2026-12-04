@@ -1,5 +1,12 @@
 # Evidence: walking away
 
+## In plain words
+- Putting more into a failing course ("escalation of commitment") is common and well documented. Saving face and time already spent drive it. Expecting regret about quitting also pushes people to stay.
+- A strong outside option gives negotiators power, but a rival's offer in the other side's hands can backfire.
+- In one large field experiment, people stuck on a big decision who changed after a coin toss were happier six months later. The result rests on self-reported happiness from volunteers.
+- Revealing a real deadline helped in one lab experiment, while a pooled study found time pressure raises concessions. Field evidence with professionals is missing.
+- Most evidence is from labs, scenarios and student samples. No study here tested pre-set walk-away lines.
+
 Ratings: STRONG, MODERATE, MIXED, WEAK, PRACTICE.
 
 ## Studies

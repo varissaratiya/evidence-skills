@@ -1,5 +1,12 @@
 # Evidence: trust and credibility
 
+## In plain words
+- People trust you more when they see you as able, caring and honest. Large worker studies link this to real behaviour and job performance. This is the strongest finding here.
+- Warmth and competence are the two main traits people judge. That warmth is judged first is not verified. Being high on both gets the best reactions.
+- Steady, reliable behaviour rebuilds trust. Deception is the exception: in the lab it did not fully heal, even after an apology.
+- When you fail, matching your response to the failure works best: apologise for a skill failure, deny a false charge with evidence. Staying silent was worse.
+- The "show a small flaw to be liked" trick rests on an old, small study and is weak. Most repair studies used students and hypothetical cases.
+
 Ratings: STRONG, MODERATE, MIXED, WEAK, PRACTICE.
 
 ## Studies

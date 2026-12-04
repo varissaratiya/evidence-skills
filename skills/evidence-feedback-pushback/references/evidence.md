@@ -1,5 +1,13 @@
 # Evidence: feedback and pushback
 
+## In plain words
+
+- On average feedback helps, but about a third of feedback effects were negative, so it is a risk, not a gift.
+- Feedback had a medium effect in a big review of education studies, and the effect varied with what the feedback said.
+- In school experiments, critical feedback that stated high standards and belief in the student raised revisions and grades, most where trust was low. It is untested with adults at work.
+- Less favourable ratings brought doubts about their accuracy. Students believed the praise sandwich helped, but studies found no sign it improved later performance.
+- A listening-based counselling style (motivational interviewing) gives a modest edge with resistance, mostly in health care.
+
 Ratings: STRONG, MODERATE, MIXED, WEAK, PRACTICE.
 
 ## Studies

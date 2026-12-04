@@ -1,5 +1,13 @@
 # Evidence: price increases on existing customers
 
+## In plain words
+
+- People accept price rises that look driven by costs or a threat to the seller, and resent ones that look like exploiting demand.
+- Whether customers say they will buy again depends on the size of the rise and on how fair the motive looks. Satisfaction softens both.
+- Customers who later see a lower price, or see newcomers get one, buy less and may resent the firm. Those studies are about cuts and price gaps, not rises.
+- Loss aversion (losses feel about twice as bad as gains, on average) is real in pooled data, but critics dispute how general it is.
+- Evidence is moderate and mostly from surveys and labs. Field data on keeping customers after a planned rise is thin.
+
 Rating key as in the build spec. Most sources were verified through abstracts, repository records or publisher pages, not full text.
 
 ## Studies

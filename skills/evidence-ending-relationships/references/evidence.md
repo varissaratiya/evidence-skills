@@ -1,5 +1,13 @@
 # Evidence: ending relationships
 
+## In plain words
+
+- How an unwelcome decision is made and explained shapes trust, payback and withdrawal, often more than the decision itself.
+- Fair process, respectful treatment and honest information each add their own benefit. This is the strongest evidence here, from large reviews of workplace studies.
+- Real explanations help, and excuses citing outside factors work better than defending your choice.
+- One recent service study found that pairing a cut-back with explanation, compensation and help finding alternatives eased anger.
+- No study tests scripts for firing a customer or ending a partnership, so advice on those is thin.
+
 Ratings: STRONG, MODERATE, MIXED, WEAK, PRACTICE.
 
 ## Studies

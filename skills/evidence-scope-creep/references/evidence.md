@@ -1,5 +1,12 @@
 # Evidence: scope creep
 
+## In plain words
+- Big public projects very often cost more than planned. One study found nine in ten ran over.
+- Planners guess too low even when they know this. Looking at how similar past jobs went is the fix the authors recommend. How well that works for small jobs is not yet tested.
+- Changes after signing are costly: in highway contracts, about 7.5 to 14 percent of the winning bid.
+- People agree to direct requests more often than the asker expects.
+- Giving a true reason, and help when you cut something, tends to make limits easier to accept. That evidence is stronger than the evidence on estimating.
+
 Ratings: STRONG, MODERATE, MIXED, WEAK, PRACTICE (see build spec).
 
 ## Studies

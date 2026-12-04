@@ -1,5 +1,13 @@
 # Evidence: Pitching
 
+## In plain words
+
+- Investors often drop a deal early over one fatal flaw, and they weigh the team heavily.
+- Preparedness predicted VC funding in one study. Later studies found passion helps when paired with tenacity and openness to feedback, so passion is a mixed picture.
+- The questions a panel asks shape results: answering cautious questions with forward-looking answers raised funding in experiments.
+- Delivery, gender and looks swayed investors more than they admit, and founders tend to be overconfident.
+- Grant reviewers scoring the same applications showed no agreement. Evidence is moderate at best, and almost none exists on deck structure, number format or premortems.
+
 Every entry was found by web search or fetch and at least the abstract (or a library record reproducing it) was read. Where only a summary was seen, it is noted. Round 3 added items 11 to 18 and downgraded several earlier claims.
 
 ## Studies

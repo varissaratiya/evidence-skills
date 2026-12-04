@@ -1,5 +1,13 @@
 # Evidence: Rejection And Resilience
 
+## In plain words
+
+- Rejection reliably lowers mood and self-esteem. A pooled analysis of 88 studies found a moderate drop.
+- Reframing the event, especially by taking another person's view, helps a little to a moderate amount. Brief distraction helps. Suppressing thoughts does not.
+- Self-compassion training shows moderate benefits for stress and depression in randomized trials. Writing about it helps only very slightly on average.
+- Growth mindset programmes and grit are much weaker than their hype. Grit overlaps strongly with conscientiousness.
+- The claim that rejection hurts like physical pain is contested, and in one study people learned less from their own failures than from their successes (one commentary disputes the task scoring). Most studies are lab or student samples.
+
 1. Eisenberger, Lieberman and Williams, 2003, Science 302, "Does rejection hurt? An fMRI study of social exclusion". https://pubmed.ncbi.nlm.nih.gov/14551436/. 13 undergraduates; exclusion activated anterior cingulate, tied to distress; right ventral prefrontal activity correlated with lower distress. Small sample. **MIXED.**
 2. Iannetti, Salomons, Moayedi, Mouraux and Davis, 2013, Trends in Cognitive Sciences 17(8), "Beyond metaphor". https://research.dial.uclouvain.be/handle/2078.5/51560. Opinion piece arguing the overlap reflects salience and shared cognitive processes, not shared pain. **MIXED** (one side of a live debate).
 3. Gerber and Wheeler, 2009, Perspectives on Psychological Science 4(5), "On being rejected". https://www.psychologicalscience.org/journals/perspectives/j.1745-6924.2009.01158.x/ (doi 10.1111/j.1745-6924.2009.01158.x). Meta-analysis, 88 studies. Mood d = -0.50, self-esteem d = -0.70; belonging and control frustrated; arousal not blunted. A same-issue commentary questions sampling. **MODERATE.**

@@ -1,11 +1,19 @@
 # Evidence: Public Speaking
 
+## In plain words
+
+- The strongest evidence is for treating the fear itself. Pooled trials show structured programmes cut fear of public speaking a lot, and the gains grow after treatment.
+- Virtual reality practice and self-guided programmes also seem to help. These trials are small and often biased.
+- Telling yourself "I am excited" changed how people felt in one set of studies. It did not change how observers rated the speech in a direct replication.
+- Slide design findings (mark what matters, keep labels near visuals) hold up moderately well. They come from learning tests, not from studies of persuasion.
+- Evidence on filler words, pace and rehearsal for real talks is thin: a few small or lab-only studies.
+
 Every entry was found by web search or fetch and at least the abstract (or an authoritative summary of it) was read. Where only a summary was read, it is noted.
 
 ## Studies
 
 1. **Ebrahimi, Pallesen, Kenter and Nordgreen (2019).** Frontiers in Psychology. "Psychological interventions for the fear of public speaking: a meta-analysis." DOI 10.3389/fpsyg.2019.00488 (https://www.frontiersin.org/articles/10.3389/fpsyg.2019.00488/full)
-   Design: meta-analysis of 30 randomised trials, 1,355 participants, 62 interventions (50 cognitive-behavioural). Found: post-treatment effect on fear of public speaking g = 0.74, at follow-up g = 1.11, with continued improvement after treatment; technology-delivered programmes about as effective as face to face; self-report effects larger than physiological and behavioural ones (from a search summary of the paper). Rating: STRONG.
+   Design: meta-analysis (a study that pools many studies) of 30 randomised trials, 1,355 participants, 62 interventions (50 cognitive-behavioural). Found: post-treatment effect on fear of public speaking g = 0.74, at follow-up g = 1.11, with continued improvement after treatment; technology-delivered programmes about as effective as face to face; self-report effects larger than physiological and behavioural ones (from a search summary of the paper). Rating: STRONG.
 2. **Chesham, Malouff and Schutte (2018).** Behaviour Change (Cambridge). Meta-analysis of virtual reality exposure for social anxiety. https://www.cambridge.org/core/product/523AE3EAF14DD82FB614431421656FC5
    Design: two meta-analyses (abstract read on the publisher page): 6 studies, 233 participants, virtual reality exposure beat waitlist for social anxiety; 7 studies, 340 participants, no clear difference from standard exposure. Rating: MODERATE (social anxiety in general, small pooled samples).
 3. **Brooks (2014).** Journal of Experimental Psychology: General 143(3), 1144-1158. "Get excited: reappraising pre-performance anxiety as excitement." DOI 10.1037/a0035325

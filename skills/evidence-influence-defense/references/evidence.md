@@ -1,5 +1,13 @@
 # Evidence: Influence Defense
 
+## In plain words
+
+- Warning people about manipulation, with weakened examples, helps them resist. The effect fades after weeks to months unless refreshed.
+- Door-in-the-face (a big ask, then a small one) changes what people say yes to, but not what they actually do.
+- Scarcity tactics work differently depending on the kind of scarcity and the product.
+- Sticking with a bad choice because of past spending is real, and economics training did not fix it.
+- Strongest evidence: pooled studies on inoculation, door-in-the-face, scarcity and sunk cost. Weakest: cooling-off periods, which rest on one commissioned survey.
+
 1. Friestad and Wright, 1994, Journal of Consumer Research 21(1), 1 to 31, "The persuasion knowledge model". https://ideas.repec.org/a/oup/jconrs/v21y1994i1p1-31.html. Theory paper: people use knowledge of persuaders' goals and tactics to cope. **MODERATE** (conceptual, widely built on).
 2. Banas and Rains, 2010, Communication Monographs 77(3), "A meta-analysis of research on inoculation theory". doi 10.1080/03637751003758193. Meta-analysis, 54 cases. Inoculation builds resistance; resistance declines after about two weeks. Detail seen via abstract-level summaries. **STRONG.**
 3. Roozenbeek, van der Linden, Goldberg, Rathje and Lewandowsky, 2022, Science Advances, "Psychological inoculation improves resilience against misinformation on social media". https://pmc.ncbi.nlm.nih.gov/articles/PMC9401631 (doi 10.1126/sciadv.abo6254). Five preregistered RCTs plus a YouTube field test with 22,632 participants. Short videos on manipulation techniques improved recognition. **MODERATE** (recognition, not later behaviour).

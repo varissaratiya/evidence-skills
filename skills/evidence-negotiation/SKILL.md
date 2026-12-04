@@ -7,7 +7,13 @@ description: Use this when preparing or running any negotiation: opening offers,
 
 ## Big Idea
 
-The best-supported advice is modest. Making the first offer helps on money-like issues, and a reasoned, ambitious offer helps more, but extreme offers raise the risk of no deal. Value is created by exchanging information, asking about interests and trading across issues, and cooperative motives lead to more of it. Trust matters, with conditions. Popular tactics such as mirroring, labelling feelings or "strategic silence" have thin or indirect support. Overall strength: strong for first offers and cooperative motives, moderate or weaker for most tactics.
+The best-supported advice is modest.
+
+Making the first offer helps on money-like issues. A reasoned, ambitious offer helps more. But extreme offers raise the risk of no deal.
+
+Value grows when both sides share information, ask about interests and trade across issues. Cooperative motives lead to more of this. Trust matters, but with conditions.
+
+Popular tactics such as mirroring, labelling feelings or "strategic silence" have thin or indirect support. Overall strength: strong for first offers and cooperative motives. Moderate or weaker for most tactics.
 
 ## Situation Index
 
@@ -24,41 +30,41 @@ The best-supported advice is modest. Making the first offer helps on money-like 
 
 ## The Moves
 
-1. **Open first on price-like issues, with a reasoned and ambitious offer.** A preregistered meta-analysis of 90 studies found a first-offer benefit (g = 0.42) and a stronger benefit for ambitious over moderate offers (g = 1.14), at the cost of more impasses and less satisfied recipients. The effect held across cultures, for low-power negotiators and in multi-issue talks, working through the distributive issues. Example: open above your target, with a reason the other side can check. `[STRONG: Petrowsky 2025; Gunia 2013; Galinsky 2001]`
+1. **Open first on price-like issues, with a reasoned and ambitious offer.** A preregistered meta-analysis (a study that pools many studies, with its plan filed in advance) covered 90 studies. It found a first-offer benefit (g = 0.42). Ambitious offers did better than moderate ones (g = 1.14). Here g is an effect size, where bigger means a bigger effect. The cost was more failed talks and less satisfied recipients. The effect held across cultures, for low-power negotiators and in multi-issue talks. It worked through the split-the-pie issues, such as price. Example: open above your target, with a reason the other side can check. `[STRONG: Petrowsky 2025; Gunia 2013; Galinsky 2001]`
 
-2. **If they anchor first, redirect attention.** Negotiators who focused on information that conflicted with the other side's offer lost the first-offer disadvantage. Name your alternatives and the facts that do not fit their number, then counter with your own basis. Having an alternative raised individual outcomes in an older experiment, though pairing it with a goal also raised impasses. Example: "Three comparable bids came in lower; here they are." `[MODERATE: Galinsky 2001; Brett 1996]`
+2. **If they anchor first, redirect attention.** An anchor is the first number named. Negotiators who focused on facts that clashed with the other side's offer lost the first-offer disadvantage. Name your alternatives and the facts that do not fit their number. Then counter with your own basis. In an older experiment, having an alternative raised individual results. Pairing it with a goal also raised the rate of failed talks. Example: "Three comparable bids came in lower; here they are." `[MODERATE: Galinsky 2001; Brett 1996]`
 
-3. **Trade across issues, and offer equivalent packages.** In six experiments, offering several packages of equal value to you produced better results and a more cooperative climate than a single package. Example: two or three bundles combining price, timing and scope. `[MODERATE: Leonardelli 2019]`
+3. **Trade across issues, and offer equivalent packages.** In six experiments, offering several packages of equal value to you gave better results and a more cooperative mood than one package. Example: two or three bundles combining price, timing and scope. `[MODERATE: Leonardelli 2019]`
 
-4. **Ask questions and give information about interests.** Both providing and seeking information improved accuracy about the other side and joint outcomes, even when only one side did it. Asking follow-up questions raised liking in live conversations. A meta-analysis of 28 studies found cooperative motive pairs used more problem-solving and less contending. Example: "What matters most to you in this deal, delivery or cost?" `[STRONG: De Dreu 2000; MODERATE: Thompson 1991; Huang 2017]`
+4. **Ask questions and give information about interests.** Giving and seeking information both made people more accurate about the other side. Joint results improved too, even when only one side did it. Asking follow-up questions raised liking in live conversations. A meta-analysis of 28 studies found that pairs with cooperative motives used more problem-solving and less fighting. Example: "What matters most to you in this deal, delivery or cost?" `[STRONG: De Dreu 2000; MODERATE: Thompson 1991; Huang 2017]`
 
-5. **Build trust deliberately.** A meta-analysis of 38 studies supports a social exchange account in which trust shapes negotiator behaviour and outcomes, under three contingencies. Do not assume trust always helps; check the conditions before relying on it. `[STRONG: Kong 2014]`
+5. **Build trust deliberately.** A meta-analysis of 38 studies supports a social exchange account (people trade goodwill). In it, trust shapes how negotiators act and what they get, under three conditions. Do not assume trust always helps. Check the conditions before relying on it. `[STRONG: Kong 2014]`
 
-6. **Take the other person's perspective; do not fake emotion.** Perspective-taking helped find hidden agreements and claim value; empathy sometimes lowered individual profit. People conceded more to an angry opponent in experiments, but only when they used the anger to infer a limit, and anger induced fear in the receiver. Recognise this when used on you; do not feign anger. `[MODERATE: Galinsky 2008; Van Kleef 2004]`
+6. **Take the other person's perspective; do not fake emotion.** Perspective-taking helped people find hidden agreements and claim value. Empathy sometimes lowered a person's own profit. In experiments, people gave more to an angry opponent. But they did so only when they used the anger to guess a limit. The anger also made the receiver afraid. Spot this tactic when it is used on you. Do not fake anger. `[MODERATE: Galinsky 2008; Van Kleef 2004]`
 
-7. **Let pauses happen when you need thinking time.** In experiments, extended silence raised value creation, through a more deliberative mindset, without raising the share claimed. It did not help when status differences were salient. `[MODERATE: Curhan 2022]`
+7. **Let pauses happen when you need thinking time.** In experiments, long silence raised the value created. People thought more carefully. It did not raise the share each side claimed. It did not help when status differences stood out. `[MODERATE: Curhan 2022]`
 
-8. **Reveal a real deadline, and be wary of a time squeeze.** Negotiators who revealed their real final deadline did better than those who hid it, because they misjudged its effect on the other side. A meta-analysis found time pressure increased concessions and agreements, so a squeeze costs the person under it. `[MODERATE: Gino 2008; Stuhlmacher 1998]`
+8. **Reveal a real deadline, and be wary of a time squeeze.** Negotiators who revealed their real final deadline did better than those who hid it. They had misjudged how the reveal would affect the other side. A meta-analysis found that time pressure increased concessions and agreements, so a squeeze costs the person under it. `[MODERATE: Gino 2008; Stuhlmacher 1998]`
 
 ## What The Evidence Does Not Support
 
 - That mirroring wins deals. One study of behavioural mimicry found better outcomes, but I found no direct replication. `[WEAK: Maddux 2008]`
-- That "labelling" emotions or "tactical empathy" improves outcomes. The only study found is brain imaging showing that labelling your own reaction to images lowers amygdala response, which is neuroscience, not negotiation. No negotiation experiment found; it stays `PRACTICE`. `[WEAK: Lieberman 2007]`
+- That "labelling" emotions or "tactical empathy" improves outcomes. The only study found is brain imaging. It shows that labelling your own reaction to images lowers amygdala response. That is neuroscience, not negotiation. I found no negotiation experiment, so it stays `PRACTICE`. `[WEAK: Lieberman 2007]`
 - A Mislin meta-analysis on trust or emotion in negotiation. I could not find one.
-- That the first mover always wins. Under information asymmetry, a second-mover edge appeared in one study and replication. `[MIXED: Maaravi 2017]`
+- That the first mover always wins. Under information asymmetry (one side knows more), one study and its replication found a second-mover edge. `[MIXED: Maaravi 2017]`
 - That silence is a pressure tactic. The tested benefit was value creation, not claiming.
 - That empathy is always better than cool perspective-taking.
 
 ## Backfire And Limits
 
-- Ambitious openers create impasses and ill will, more in long relationships.
-- Findings come mostly from students in simulated deals; real experts and other cultures may differ.
-- First offers work through distributive issues; they do less for integrative trades.
-- Gains from information exchange need the other side to reciprocate.
+- Ambitious openers create failed talks and ill will, more so in long relationships.
+- Findings come mostly from students in simulated deals. Real experts and other cultures may differ.
+- First offers work through split-the-pie issues. They do less for trades that grow the pie.
+- Gains from sharing information need the other side to share back.
 
 ## Honest Use
 
-Give real reasons, real alternatives and real deadlines. Do not invent a competing bid, fake anger, fake urgency or a deadline that does not exist. Information sharing should be selective and truthful: you may keep your limit private without lying about it.
+Give real reasons, real alternatives and real deadlines. Do not invent a competing bid, fake anger, fake urgency or a deadline that does not exist. Share information selectively and truthfully. You may keep your limit private without lying about it.
 
 ## Test Set
 

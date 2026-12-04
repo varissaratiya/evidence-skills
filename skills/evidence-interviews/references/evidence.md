@@ -1,5 +1,13 @@
 # Evidence: Interviews
 
+## In plain words
+
+- Structured interviews (same questions, scored on a set guide) predict job performance best of the methods compared. Older, bigger numbers were too high.
+- Free-form interviews make interviewers more confident without making them more accurate.
+- Self-promotion lifts interview ratings far more than it predicts later job performance.
+- Anxiety lowers interview performance a little. First impressions shape later ratings.
+- US field tests show no drop in hiring discrimination against Black applicants since 1989. Evidence is strong on structure and bias, moderate on candidate tactics, and absent on STAR.
+
 Every entry was found by web search or fetch and at least the abstract or an authoritative summary was read. Where only a summary was seen, it is noted.
 
 ## Studies

@@ -1,5 +1,13 @@
 # Evidence: discovery questions
 
+## In plain words
+
+- People who ask more questions, especially follow-ups, are liked more, and they do not expect this.
+- Open questions went with better results in negotiations, shown in an analysis of 309 negotiations and in experiments. This is very new and not yet repeated by others.
+- Motivational interviewing (a counselling style that helps people find their own reasons to change) gives small to moderate gains against no treatment or plain advice. It adds little over other active treatments. Most trials are in health settings.
+- Good listening reduced defensiveness in lab studies. Quick replies went with feeling connected. Paraphrasing alone showed weak gains.
+- No independent test of SPIN selling or of strategic silence was found.
+
 Ratings: STRONG, MODERATE, MIXED, WEAK, PRACTICE. Abstracts were read for every entry below.
 
 ## Studies

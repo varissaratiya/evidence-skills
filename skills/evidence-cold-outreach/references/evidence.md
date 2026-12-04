@@ -1,5 +1,13 @@
 # Evidence: Cold Outreach
 
+## In plain words
+
+- Asking in person gets far more yeses than email, and people who ask guess too low how often strangers will agree.
+- Asking for advice raised how competent the asker seemed, especially on hard tasks. A brief, sincere thank-you roughly doubled the chance of help again in experiments.
+- Small-ask-then-big-ask tricks (foot-in-the-door, door-in-the-face) have small effects and often do not change real behavior.
+- No peer-reviewed field test was found on subject lines, length or send time for messages to strangers. Reply-rate benchmarks come from vendors.
+- Overall evidence is moderate for the asker-bias findings and mixed for tactics. Most studies used students or consumers, and effects on B2B decision makers and outside the US are untested.
+
 Every entry was found by web search and at least the abstract or an authoritative summary was read. Where I could not read the full text, that is noted in Search notes.
 
 ## Studies

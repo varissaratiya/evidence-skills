@@ -1,5 +1,12 @@
 # Evidence: sceptical audiences
 
+## In plain words
+- Corrections work. The "backfire effect" (a correction making belief in the false claim stronger) was not found in large experiments, so it is rare at most.
+- Showing people a manipulation trick before they meet it helps them spot it. The benefit fades within about two months unless you remind them.
+- Arguments alone did little in field studies. Listening and swapping personal stories gave small shifts that lasted months.
+- Admitting uncertainty cost only a little trust.
+- Many of the studies used US samples, and several were online experiments. Effects are small, and a few results are contested or based on one small study.
+
 Ratings: STRONG, MODERATE, MIXED, WEAK, PRACTICE.
 
 ## Studies

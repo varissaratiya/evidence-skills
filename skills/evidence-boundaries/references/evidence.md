@@ -1,5 +1,13 @@
 # Evidence: Boundaries And Saying No
 
+## In plain words
+
+- People who ask for things get more yeses than they expect, and a refusal lands softer than the person refusing fears.
+- Being too passive or too pushy both make people seem less effective, and people judge their own level badly.
+- Assertiveness training had a medium effect in social anxiety trials, with mixed results in health-care students. Whether it helps with refusing at work is not tested.
+- Overload, unpaid extras and after-hours email expectations go with worse health and slower pay growth. Fixing the workload helps more than personal coping, but many of these studies only show links.
+- Overall evidence is mixed and thin. Nothing here tests scripts like DESC, or how reasons and tone change a refusal.
+
 1. Bohns, 2016, Current Directions in Psychological Science 25(2), 119 to 123, "(Mis)understanding our influence over others". doi 10.1177/0963721415628011. Review. Across more than 14,000 requests, requesters underestimated compliance by about 48% on average, because they underweight discomfort of refusing. **MODERATE.**
 2. Flynn and Lake, 2008, Journal of Personality and Social Psychology 95(1), 128 to 143, "If you need help, just ask". doi 10.1037/0022-3514.95.1.128. Six studies; people underestimated by as much as 50% the chance others would agree to direct requests for help. **MODERATE.**
 3. Ames and Flynn, 2007, Journal of Personality and Social Psychology 92(2), 307 to 324, "What breaks a leader". doi 10.1037/0022-3514.92.2.307. Three studies, qualitative and quantitative. Very low and very high assertiveness both lowered leadership effectiveness ratings. **MODERATE.**
