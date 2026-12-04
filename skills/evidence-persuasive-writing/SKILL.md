@@ -7,41 +7,43 @@ description: Use this when writing an email, headline, letter, landing page or a
 
 ## Big Idea
 
-The best-supported findings are modest and often disappointing for people hoping for a trick. Gain versus loss framing has small, context-dependent effects: gain frames helped prevention behaviour a little in one large meta-analysis and did nothing for attitudes or intentions. Plain, easy-to-read writing is better supported than fancy wording, with controlled experiments showing needless complexity makes writers look less intelligent, and large tax-letter trials showing simplified letters help people act. Naming a specific plan (when and how) beats a bare reminder in field trials, though the gains are small. Published nudge-style trials overstate effects: one large comparison found academic papers reported about six times the effect of the same teams' own trials, mostly through selective publication. Overall strength: MIXED on framing, MODERATE on simplicity and planning prompts, and thin on length, specificity and call-to-action rules (mostly vendor tests, not peer review).
+The evidence is thin and the effects are small, so treat any wording rule as a hypothesis to test. Gain versus loss framing barely matters: meta-analyses find tiny or no differences, and a 15,929-person, 84-country experiment found loss frames mainly raised anxiety. The best-supported practical lever is making the action simple and visible: simplified forms and letters raised take-up in large government field trials, though those bundled several changes. Lab claims that fancy words or hard fonts change judgment are weaker, and one related fluency effect failed to replicate in a 17-study pooled test. Published nudge effects run several times larger than the same teams' own trials. Overall strength: MIXED on framing, MODERATE on simplified forms, planning prompts and name personalisation, WEAK on word choice, and unverified on length, urgency and call-to-action rules.
 
 ## Situation Index
 
 - Choosing a gain or loss message: Move 1.
 - Editing for readability and word choice: Move 2.
 - Writing headlines or subject lines: Move 3.
-- Writing a letter that asks people to do something: Move 4.
+- Writing a letter or form that asks people to act: Move 4.
 - Someone quotes an A/B test or best-practice rule: Move 5.
 - Asking people to do something by a date or at a place: Move 6.
-- Deciding how long a message should be: see the evidence section below.
+- Writing to one person about their problem: Move 7.
+- Deciding length, urgency or politeness wording: see the evidence section below.
 
 ## The Moves
 
-1. **Pick a frame by the behaviour, then test it.** Across 94 studies, gain-framed messages were slightly more likely to encourage prevention behaviour (r about .08) and framing had no effect on attitudes or intentions or on detection behaviour. In another review gain frames helped for disease prevention in general but not for skin cancer or safer sex. For cancer detection, loss frames improved behaviour in one review. Example: for a flu shot reminder, try "protect yourself this winter" against "risk missing work", on a small split. [MIXED: Gallagher and Updegraff 2012; O'Keefe and Jensen 2007; O'Keefe and Wu 2012; Ainiwaer 2021]
-2. **Choose the plainer word.** In experiments with real application essays, swapping words for longer synonyms made the author seem less intelligent; the effect ran through how hard the text was to read, and a hard-to-read font did the same. A broader review links easy processing to higher ratings of truth and quality. Example: "use" not "utilise". [MODERATE: Oppenheimer 2006; Alter and Oppenheimer 2009]
-3. **Treat headline advice as a hypothesis, and test personal touches.** In randomised email trials with three companies, putting the recipient's name in the subject line raised opens by about a fifth and cut unsubscribes. No peer-reviewed rule for the best headline wording was found, though a large archive of news headline tests exists (Upworthy). Example: write four honest versions and test them, including one that names the reader. [MODERATE: Sahni 2018; Matias 2021 as data source; headline wording rules unverified]
-4. **Make the action clear, and set expectations for small effects.** Field trials of letters to taxpayers found messages with social norms or public-good wording raised payment among more than 200,000 people in the UK. In a population-wide Belgian trial, simplified reminder letters raised filing and payment, and in Guatemala a social-norm letter and a deliberate-choice letter raised payment while the simplified letter alone did not. Example: state the action, the deadline and how, once, in short plain sentences. [MODERATE: Hallsworth 2017; Imbert et al. 2020; Kettle et al. 2016]
-5. **Discount headline effect sizes.** In a study of 126 trials run by two nudge units versus papers in journals, journal papers reported an 8.7 point take-up effect; the nudge units' own trials found 1.4 points, with selective publication and low power explaining about 70 percent of the gap. Example: if a case study claims a 30 percent lift, ask how many failed tests were not shown. [STRONG: DellaVigna and Linos 2022]
-
-6. **Ask for a plan, not only an action.** Helping people say when and where they will act raised turnout by 4 points in a large phone experiment and produced a medium-to-large average effect in a goal-setting meta-analysis, but a sticky-note planning prompt for colonoscopies added only one point. Example: "Pick your slot and write it in your calendar now." Expect a small gain. [MODERATE: Nickerson and Rogers 2010; Gollwitzer and Sheeran 2006; MIXED: Milkman 2012]
+1. **Pick a frame by the behaviour, expect little, and test.** A meta-analysis of 93 studies found gain frames only very slightly more persuasive for prevention, mostly from dental hygiene messages, with no difference for safer sex, skin cancer or diet. A larger one (94 studies) found gain frames a little better for prevention behaviour (r about .08) and no effect on attitudes or intentions. Loss frames improved cancer detection behaviour in one review (24 trials), with the effect fading. In the 84-country test, loss frames raised anxiety with little or no benefit. Example: for a flu shot reminder, split test "protect yourself this winter" against "risk missing work" and avoid scare wording. [MIXED: Gallagher and Updegraff 2012; O'Keefe and Jensen 2007; O'Keefe and Wu 2012; Ainiwaer 2021; Dorison 2022]
+2. **Prefer plain wording, but do not expect a trick.** Lab experiments found that swapping in longer synonyms made an essay's author seem less intelligent, but I found no replication and the judges were students. A broader review links easy processing to higher truth ratings, yet a related claim that hard fonts improve reasoning failed across 17 pooled studies. Example: "use" not "utilise". [WEAK: Oppenheimer 2006; MODERATE: Alter and Oppenheimer 2009 as review only]
+3. **Treat headline advice as a hypothesis, and test personal touches.** In randomised email trials with three companies, putting the recipient's name in the subject line raised opens by about a fifth and cut unsubscribes. No peer-reviewed rule for the best headline wording was found. Example: write four honest versions and test them, including one that names the reader. [MODERATE: Sahni 2018; headline wording rules unverified]
+4. **Cut the effort of acting, and say what to do.** An IRS trial with 35,050 filers found that simplified forms and a more noticeable mailing raised benefit claims, while stigma and audit reassurance did nothing. Letters with social norm or public good wording raised tax payment among over 200,000 UK people, and in Belgium simplified letters raised filing and payment. In Guatemala the simplified letter alone did not raise payment. Example: state the action, the deadline and how, once, in short plain sentences. [MODERATE: Bhargava and Manoli 2015; Hallsworth 2017; Imbert 2020; Kettle 2016]
+5. **Discount headline effect sizes.** In 126 trials from two nudge units compared with journal papers, journals reported an 8.7 point take-up effect against 1.4 points in the units' own trials, with selective publication and low power explaining about 70 percent of the gap. Example: if a case study claims a 30 percent lift, ask how many failed tests were not shown. [STRONG: DellaVigna and Linos 2022]
+6. **Ask for a plan, not only an action.** Helping people say when and where they will act raised turnout by 4 points in a large phone experiment and gave a medium to large average effect in a goal meta-analysis, but a sticky note prompt for colonoscopies added one point. Example: "Pick your slot and write it in your calendar now." Expect a small gain. [MODERATE: Nickerson and Rogers 2010; Gollwitzer and Sheeran 2006; MIXED: Milkman 2012]
+7. **Be concrete about the person's situation.** Five studies, including over 1,000 real customer conversations, found that tangible, specific language raised satisfaction and purchase, apparently because it signalled listening. This is spoken customer service, not written persuasion. Example: "I will email the invoice to you by Friday" not "we will be in touch". [MODERATE: Packard and Berger 2020]
 
 ## What The Evidence Does Not Support
 
-- "Loss framing always beats gain framing" or the reverse: effects are small and depend on behaviour and audience. [MIXED]
-- Universal rules on ideal subject-line length, ideal email length or button colour: no peer-reviewed evidence found. The one verified subject-line trial tested personalisation, not length.
-- That specificity, urgency or a stronger call to action always lifts response: I could not verify controlled studies. [PRACTICE]
-- Big published lifts as the expected result: published results are inflated. [STRONG: DellaVigna and Linos 2022]
-- Fluency effects are universal: one author's experiments on word complexity, a review, and one lab truth study support them; replications on real persuasive text were not verified. [WEAK to MODERATE]
+- "Loss framing always beats gain framing" or the reverse: effects are tiny and depend on the behaviour. [MIXED]
+- Loss or fear frames as a free boost: the largest test found more anxiety and no gain in intentions. [MODERATE: Dorison 2022]
+- Universal rules on ideal subject-line length, email length, urgency or button colour: no peer-reviewed trial verified. A 2026 journal paper on email language was seen only as a citation record, so it is not relied on.
+- "Please" or "thanks in advance" lifting compliance: a 12-experiment paper found a polite word alone had little effect, and a lab study found "thanks in advance" lowered effort. [MIXED: Gasper and Heyman 2022; WEAK: Bruttel 2022]
+- Big published lifts as the expected result. [STRONG: DellaVigna and Linos 2022]
+- Fancy or hard-to-read text as a persuasion tool: disfluent fonts did not improve reasoning in pooled replications. [STRONG: Meyer 2015, null result]
 
 ## Backfire And Limits
 
-- Fear or loss frames can turn people away if they feel threatened and cannot act; the reviews I read did not test this directly.
-- Most framing trials are health messages in Western samples; transfer to sales or fundraising is not shown.
-- Letter studies come from tax and government settings where recipients are obliged to respond; marketing audiences differ.
+- Loss frames raised anxiety across 84 countries without moving intentions; threat with no clear action can also turn people away.
+- Most framing trials are health messages; transfer to sales or fundraising is not shown.
+- Letter studies come from tax and benefit settings where recipients have a stake or duty; marketing audiences differ.
 - Clickbait headlines may win a test and cost trust later. This is `PRACTICE`, not studied here.
 
 ## Honest Use
@@ -50,14 +52,14 @@ Persuade with accurate content. No false deadlines, no fake counts of "people vi
 
 ## Test Set
 
-1. Health clinic wants to boost screening sign-ups. Good answer: test a loss frame for detection and a gain frame for prevention, expect small differences.
-2. An agency promises "plain English doubles conversions". Good answer: plain wording is supported for credibility; the doubling is unverified, so test it.
+1. Health clinic wants more screening sign-ups. Good answer: test frames, expect small differences, avoid fear framing.
+2. An agency promises "plain English doubles conversions". Good answer: simpler forms and letters help in field trials; the doubling is unverified, so test it.
 3. A blog says "all emails should be under 75 words". Good answer: no peer-reviewed support found; test on your own list.
-4. A report shows a 25 percent lift from a nudge. Good answer: published effects are inflated by selective publication; plan for a smaller effect.
-5. Letter asking residents to pay a bill. Good answer: clear action, one deadline, accurate norm statements if true.
+4. A report shows a 25 percent lift from a nudge. Good answer: published effects are inflated; plan for a smaller effect.
+5. Letter asking residents to pay a bill. Good answer: clear action, one deadline, accurate norm statements if true, no "thanks in advance" tricks.
 
 ## One-Line Memory
 
-Write plainly, tell the truth about the stakes, test your own version, and expect smaller effects than the case study.
+Make acting easy, be concrete and truthful, test your own version, and expect smaller effects than the case study.
 
 Evidence and sources: see references/evidence.md.
