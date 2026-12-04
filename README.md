@@ -22,12 +22,33 @@ Also covered: why MBTI and DISC have little independent support ([buyer-types](s
 
 ## Quick install
 
+In Claude Code, add this repo as a marketplace and install it:
+
+```
+/plugin marketplace add VTIE/evidence-skills
+/plugin install evidence-skills@evidence-skills
+```
+
+Or copy the skills by hand:
+
 ```bash
 git clone https://github.com/VTIE/evidence-skills.git
 cp -R evidence-skills/skills/* ~/.claude/skills/
 ```
 
 Want just one? Copy that skill's folder instead, like `cp -R evidence-skills/skills/evidence-negotiation ~/.claude/skills/`. Then ask Claude about your situation in plain words, and the right skill loads.
+
+## See it work
+
+You ask: *"They opened with a number far too low. How do I reply?"*
+
+The `evidence-negotiation` skill answers from the research and tells you how strong it is:
+
+- Name your alternatives and the facts that don't fit their number, then counter with your own basis. People who focused on facts that clashed with the other side's offer lost the first-offer disadvantage in the studies behind this.
+- Know the cost of opening high. Ambitious first offers did better on price, but they came with more failed talks and less satisfied recipients in a large meta-analysis.
+- It marks which advice is `STRONG` (first offers, cooperative motives) and which is thin (mirroring, labelling feelings, strategic silence), so you know what to lean on.
+
+Every move links back to the study behind it in `references/evidence.md`.
 
 ## Which skill for which situation
 
@@ -145,3 +166,5 @@ Because that's often the honest answer. For example, there's little published re
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+Found a wrong or weak claim? See [CONTRIBUTING.md](CONTRIBUTING.md) and open an issue with the source.

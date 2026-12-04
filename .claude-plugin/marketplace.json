@@ -1,0 +1,16 @@
+{
+  "name": "evidence-skills",
+  "owner": {
+    "name": "VTIE"
+  },
+  "plugins": [
+    {
+      "name": "evidence-skills",
+      "source": "./",
+      "description": "31 research-backed skills for negotiation, pricing, hard conversations, boundaries, pitching and interviews. Every claim is cited and rated by strength of evidence."
+    }
+  ],
+  "metadata": {
+    "description": "Research-backed skills for negotiation, pricing, hard conversations, boundaries, pitching and interviews, each claim cited and rated by strength of evidence."
+  }
+}
