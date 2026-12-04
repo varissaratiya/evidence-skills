@@ -36,6 +36,8 @@ git clone https://github.com/VTIE/evidence-skills.git
 cp -R evidence-skills/skills/* ~/.claude/skills/
 ```
 
+Not sure which skill fits? Ask for `evidence-start-here`. It asks about your situation, picks the right skill and hands off.
+
 Want just one? Copy that skill's folder instead, like `cp -R evidence-skills/skills/evidence-negotiation ~/.claude/skills/`. Then ask Claude about your situation in plain words, and the right skill loads.
 
 ## See it work
@@ -79,7 +81,7 @@ Every move links back to the study behind it in `references/evidence.md`.
 | Pitch investors, funders or a panel | `evidence-pitching` |
 | Prepare for a job interview | `evidence-interviews` |
 
-All 31 skills are listed with descriptions further down.
+All 31 skills are listed with descriptions further down, plus `evidence-start-here`, which picks one for you.
 
 ## What makes this different
 
