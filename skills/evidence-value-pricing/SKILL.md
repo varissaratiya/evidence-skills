@@ -1,6 +1,6 @@
 ---
 name: evidence-value-pricing
-description: Use this when setting a price or discussing price with a buyer: who names a number first, anchoring, precise versus round numbers, price endings, fees and add-ons, and what research does and does not support. For freelancers, sellers, landlords and marketplace sales.
+description: "Use this when setting a price or discussing price with a buyer: who names a number first, anchoring, precise versus round numbers, price endings, fees and add-ons, and what research does and does not support. For freelancers, sellers, landlords and marketplace sales."
 ---
 
 # Evidence-Based Pricing Conversations

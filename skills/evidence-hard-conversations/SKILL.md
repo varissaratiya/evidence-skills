@@ -1,6 +1,6 @@
 ---
 name: evidence-hard-conversations
-description: Use this when you must have a tense, emotional or high-stakes conversation: conflict with a colleague, partner or relative, delivering bad news, apologising, or choosing between a call, message or meeting. Covers regulation, apology, channel and what popular methods actually show.
+description: "Use this when you must have a tense, emotional or high-stakes conversation: conflict with a colleague, partner or relative, delivering bad news, apologising, or choosing between a call, message or meeting. Covers regulation, apology, channel and what popular methods actually show."
 ---
 
 # Hard Conversations: What The Evidence Says

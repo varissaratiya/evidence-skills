@@ -7,7 +7,7 @@
 - Precise numbers, prices just under a round number, and fees shown late all change behaviour in tests. Most tests used amateurs, consumers or one market, so they may not carry to business deals.
 - Pay-what-you-want and value-based quoting have thin or no evidence for services and business buyers.
 
-Rating key as in the build spec. Verification was by abstracts, repository pages and publisher records.
+Rating key: see docs/methodology.md. Verification was by abstracts, repository pages and publisher records.
 
 ## Studies
 

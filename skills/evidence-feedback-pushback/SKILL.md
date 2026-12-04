@@ -1,6 +1,6 @@
 ---
 name: evidence-feedback-pushback
-description: Use this when giving criticism or feedback, receiving it, or facing defensiveness, resistance or pushback from a customer, colleague, manager, partner or family member. Covers what feedback does to performance, trust, and how to handle resistance.
+description: "Use this when giving criticism or feedback, receiving it, or facing defensiveness, resistance or pushback from a customer, colleague, manager, partner or family member. Covers what feedback does to performance, trust, and how to handle resistance."
 ---
 
 # Feedback And Pushback: What The Evidence Says

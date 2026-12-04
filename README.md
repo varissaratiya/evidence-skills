@@ -197,7 +197,7 @@ Because that's often the honest answer. For example, there's little published re
 
 ## Limits
 
-- About 272 distinct DOIs appear across the evidence files, plus some sources linked by other stable URLs. A link doesn't prove a skill describes its paper perfectly.
+- Over 270 distinct DOIs appear across the evidence files, plus some sources linked by other stable URLs. A link doesn't prove a skill describes its paper perfectly.
 - Much of the research uses Western participants, often students or online samples. Results may differ in your culture, industry or relationship.
 
 ## License

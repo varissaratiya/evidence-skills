@@ -8,7 +8,7 @@
 - Loss aversion (losses feel about twice as bad as gains, on average) is real in pooled data, but critics dispute how general it is.
 - Evidence is moderate and mostly from surveys and labs. Field data on keeping customers after a planned rise is thin.
 
-Rating key as in the build spec. Most sources were verified through abstracts, repository records or publisher pages, not full text.
+Rating key: see docs/methodology.md. Most sources were verified through abstracts, repository records or publisher pages, not full text.
 
 ## Studies
 

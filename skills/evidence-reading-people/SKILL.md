@@ -1,6 +1,6 @@
 ---
 name: evidence-reading-people
-description: Use this when someone wants to judge whether a person is lying, trustworthy or what they are like: interviews, negotiations, sales calls, hiring, dating, disputes. Gives what research says works (little from body language) and what to do instead.
+description: "Use this when someone wants to judge whether a person is lying, trustworthy or what they are like: interviews, negotiations, sales calls, hiring, dating, disputes. Gives what research says works (little from body language) and what to do instead."
 ---
 
 # Evidence: Reading People

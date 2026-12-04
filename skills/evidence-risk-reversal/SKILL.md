@@ -1,6 +1,6 @@
 ---
 name: evidence-risk-reversal
-description: Use this when you sell or ask people to commit and the barrier is fear of a bad choice: guarantees, refunds, free trials, pilots, return policies, samples or first-project offers. Covers loss aversion, the certainty effect, quality signalling, trial length and abuse limits.
+description: "Use this when you sell or ask people to commit and the barrier is fear of a bad choice: guarantees, refunds, free trials, pilots, return policies, samples or first-project offers. Covers loss aversion, the certainty effect, quality signalling, trial length and abuse limits."
 ---
 
 # Risk Reversal

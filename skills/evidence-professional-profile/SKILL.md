@@ -1,6 +1,6 @@
 ---
 name: evidence-professional-profile
-description: Use this when writing or improving an online professional profile (LinkedIn, portfolio, bio), deciding what to show or post, handling photos and self-promotion, or asking how profiles affect hiring and opportunities. Evidence from field experiments and hiring audits.
+description: "Use this when writing or improving an online professional profile (LinkedIn, portfolio, bio), deciding what to show or post, handling photos and self-promotion, or asking how profiles affect hiring and opportunities. Evidence from field experiments and hiring audits."
 ---
 
 # Evidence-Based Professional Profile

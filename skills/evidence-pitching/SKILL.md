@@ -1,6 +1,6 @@
 ---
 name: evidence-pitching
-description: Use this when preparing a pitch to investors, funders, grant panels, a board or any decision group; deciding how much passion versus preparation to show; handling tough questions; or checking base rates and your own overconfidence before you ask.
+description: "Use this when preparing a pitch to investors, funders, grant panels, a board or any decision group; deciding how much passion versus preparation to show; handling tough questions; or checking base rates and your own overconfidence before you ask."
 ---
 
 # Evidence-Based Pitching

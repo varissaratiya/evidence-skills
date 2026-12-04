@@ -7,7 +7,7 @@
 - People agree to direct requests more often than the asker expects.
 - Giving a true reason, and help when you cut something, tends to make limits easier to accept. That evidence is stronger than the evidence on estimating.
 
-Ratings: STRONG, MODERATE, MIXED, WEAK, PRACTICE (see build spec).
+Ratings: STRONG, MODERATE, MIXED, WEAK, PRACTICE (see docs/methodology.md).
 
 ## Studies
 

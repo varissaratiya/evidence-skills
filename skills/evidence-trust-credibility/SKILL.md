@@ -1,6 +1,6 @@
 ---
 name: evidence-trust-credibility
-description: Use this when you need someone to trust you or your work: a new client, manager, team, customer or partner, or after you made a mistake. Covers ability, benevolence and integrity, warmth and competence, disclosure, admitting flaws, consistency and repairing broken trust.
+description: "Use this when you need someone to trust you or your work: a new client, manager, team, customer or partner, or after you made a mistake. Covers ability, benevolence and integrity, warmth and competence, disclosure, admitting flaws, consistency and repairing broken trust."
 ---
 
 # Trust And Credibility

@@ -1,6 +1,6 @@
 ---
 name: evidence-price-increases
-description: Use this when raising prices, fees, rent or rates for existing customers, clients, members or tenants: how to explain it, how big to go, how people judge fairness, and what the research says about reactions. Not for setting a first price.
+description: "Use this when raising prices, fees, rent or rates for existing customers, clients, members or tenants: how to explain it, how big to go, how people judge fairness, and what the research says about reactions. Not for setting a first price."
 ---
 
 # Evidence-Based Price Increases

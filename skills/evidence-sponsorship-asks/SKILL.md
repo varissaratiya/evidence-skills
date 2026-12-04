@@ -1,6 +1,6 @@
 ---
 name: evidence-sponsorship-asks
-description: Use this when asking for money, sponsorship, donations, backing or a partnership: choosing ask size, match offers, giving a reason, telling one person's story, or judging social pressure. Covers fundraising field experiments and request-compliance meta-analyses.
+description: "Use this when asking for money, sponsorship, donations, backing or a partnership: choosing ask size, match offers, giving a reason, telling one person's story, or judging social pressure. Covers fundraising field experiments and request-compliance meta-analyses."
 ---
 
 # Evidence-Based Sponsorship And Funding Asks

@@ -1,6 +1,6 @@
 ---
 name: evidence-interviews
-description: Use this when preparing for or running a job or selection interview: choosing structured versus unstructured questions, handling first impressions, self-promotion, answer structure such as STAR, bias, rapport and interview nerves. Written for candidates and interviewers.
+description: "Use this when preparing for or running a job or selection interview: choosing structured versus unstructured questions, handling first impressions, self-promotion, answer structure such as STAR, bias, rapport and interview nerves. Written for candidates and interviewers."
 ---
 
 # Evidence-Based Interviews

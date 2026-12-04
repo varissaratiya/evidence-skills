@@ -1,6 +1,6 @@
 ---
 name: evidence-influence-defense
-description: Use this when someone feels pressured, rushed or manipulated: sales pushes, scams, fake scarcity or urgency, sunk-cost traps, biased decisions. What research says helps resist, and which famous persuasion tricks are weaker than claimed.
+description: "Use this when someone feels pressured, rushed or manipulated: sales pushes, scams, fake scarcity or urgency, sunk-cost traps, biased decisions. What research says helps resist, and which famous persuasion tricks are weaker than claimed."
 ---
 
 # Evidence: Influence Defense

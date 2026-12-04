@@ -1,6 +1,6 @@
 ---
 name: evidence-boundaries
-description: Use this when someone struggles to say no, set limits or avoid overcommitting: extra work, favours, family asks, clients, after-hours messages. What research says about refusal, assertiveness, overload and burnout, and what is not evidenced (scripts like DESC).
+description: "Use this when someone struggles to say no, set limits or avoid overcommitting: extra work, favours, family asks, clients, after-hours messages. What research says about refusal, assertiveness, overload and burnout, and what is not evidenced (scripts like DESC)."
 ---
 
 # Evidence: Boundaries And Saying No

@@ -1,6 +1,6 @@
 ---
 name: evidence-proposals
-description: Use this when writing a quote, offer, bid or proposal that someone must accept: how many options to show, tiers and decoys, how to present price, how to state timelines, and how to word the document. Covers freelancers, sellers, job offers and team requests.
+description: "Use this when writing a quote, offer, bid or proposal that someone must accept: how many options to show, tiers and decoys, how to present price, how to state timelines, and how to word the document. Covers freelancers, sellers, job offers and team requests."
 ---
 
 # Evidence-Based Proposals And Quotes

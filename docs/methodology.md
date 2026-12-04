@@ -45,7 +45,7 @@ Then end with: `Evidence and sources: see references/evidence.md.`
 
 ## Tone and scope
 
-Generic and neutral. Examples span several settings (job, freelance, team, customer, family, community). No consultancy, studio, agency, brand-strategy or luxury framing. No swearing. No em dashes or en dashes anywhere (use commas, colons, periods). Plain English.
+Generic and neutral. Examples span several settings (job, freelance, team, customer, family, community). No swearing. No em dashes or en dashes anywhere (use commas, colons, periods). Plain English.
 
 ## Ethics
 

@@ -1,6 +1,6 @@
 ---
 name: evidence-networking
-description: Use this when building professional or personal connections, going to events, starting conversations with strangers, worrying about small talk or how you came across, or deciding whom to reach out to. Covers weak ties, networking and careers, conversation research and first impressions.
+description: "Use this when building professional or personal connections, going to events, starting conversations with strangers, worrying about small talk or how you came across, or deciding whom to reach out to. Covers weak ties, networking and careers, conversation research and first impressions."
 ---
 
 # Evidence-Based Networking

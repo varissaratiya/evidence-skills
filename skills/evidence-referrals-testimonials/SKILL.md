@@ -1,6 +1,6 @@
 ---
 name: evidence-referrals-testimonials
-description: Use this when asking for referrals, designing a referral program, collecting testimonials or reviews, using social proof, or judging whether reviews and word of mouth are trustworthy. Covers what research says works, backfires and is faked.
+description: "Use this when asking for referrals, designing a referral program, collecting testimonials or reviews, using social proof, or judging whether reviews and word of mouth are trustworthy. Covers what research says works, backfires and is faked."
 ---
 
 # Evidence-Based Referrals And Testimonials

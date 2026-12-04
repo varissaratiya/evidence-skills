@@ -1,6 +1,6 @@
 ---
 name: evidence-discovery-questions
-description: Use this when you need to understand what someone needs or wants: a customer call, job interview, user research chat, a hard conversation, or getting to know someone. Covers follow-up questions, open questions, listening, summaries and silence, and what the research does and does not show.
+description: "Use this when you need to understand what someone needs or wants: a customer call, job interview, user research chat, a hard conversation, or getting to know someone. Covers follow-up questions, open questions, listening, summaries and silence, and what the research does and does not show."
 ---
 
 # Discovery Questions

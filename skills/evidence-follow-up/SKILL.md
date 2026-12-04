@@ -1,6 +1,6 @@
 ---
 name: evidence-follow-up
-description: Use this when someone has not replied or acted and you wonder whether, when and how often to follow up: sales leads, job applications, invoices, survey requests, event invites, volunteers. Covers reminders, specific plans, small first asks, reply speed, number of touches and reactance.
+description: "Use this when someone has not replied or acted and you wonder whether, when and how often to follow up: sales leads, job applications, invoices, survey requests, event invites, volunteers. Covers reminders, specific plans, small first asks, reply speed, number of touches and reactance."
 ---
 
 # Following Up Without Nagging

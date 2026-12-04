@@ -1,6 +1,6 @@
 ---
 name: evidence-ending-relationships
-description: Use this when you need to end or step back from a customer, client, supplier, partner, collaborator, employee or working relationship, or deliver an unwelcome ending. Covers fairness, explanations, apology and limiting reputational damage.
+description: "Use this when you need to end or step back from a customer, client, supplier, partner, collaborator, employee or working relationship, or deliver an unwelcome ending. Covers fairness, explanations, apology and limiting reputational damage."
 ---
 
 # Ending A Working Relationship: What The Evidence Says

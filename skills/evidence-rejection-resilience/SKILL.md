@@ -1,6 +1,6 @@
 ---
 name: evidence-rejection-resilience
-description: Use this when someone is dealing with rejection, a "no", a failure or a setback: job or client rejections, criticism, being ghosted, a failed project. Covers what helps (reappraisal, self-compassion, writing) and hyped ideas that are weak (grit, growth mindset).
+description: "Use this when someone is dealing with rejection, a \"no\", a failure or a setback: job or client rejections, criticism, being ghosted, a failed project. Covers what helps (reappraisal, self-compassion, writing) and hyped ideas that are weak (grit, growth mindset)."
 ---
 
 # Evidence: Rejection And Resilience

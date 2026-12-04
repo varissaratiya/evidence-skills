@@ -1,6 +1,6 @@
 ---
 name: evidence-skeptical-audiences
-description: Use this when persuading doubtful, resistant or hostile people: a sceptical customer, committee, relative, neighbour or crowd, or when correcting a false belief or taking hard questions. Covers corrections, prebunking, listening-based persuasion, objections and admitting uncertainty.
+description: "Use this when persuading doubtful, resistant or hostile people: a sceptical customer, committee, relative, neighbour or crowd, or when correcting a false belief or taking hard questions. Covers corrections, prebunking, listening-based persuasion, objections and admitting uncertainty."
 ---
 
 # Sceptical Audiences: What The Evidence Says

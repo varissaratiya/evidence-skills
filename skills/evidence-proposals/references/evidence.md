@@ -8,7 +8,7 @@
 - People guess their own task times too short. Linking the guess to similar past jobs reduces the error.
 - Plain wording is understood and remembered better, even by lawyers. Most studies use students and online samples, and there is little field data.
 
-Rating key: STRONG, MODERATE, MIXED, WEAK, PRACTICE (see build spec). "Read" notes say how much of each source I opened; most were checked through abstracts and repository records.
+Rating key: STRONG, MODERATE, MIXED, WEAK, PRACTICE (see docs/methodology.md). "Read" notes say how much of each source I opened; most were checked through abstracts and repository records.
 
 ## Studies
 

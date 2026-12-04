@@ -1,6 +1,6 @@
 ---
 name: evidence-public-speaking
-description: Use this when preparing a talk, presentation or toast, managing speaking nerves, designing slides, deciding whether to cut filler words, or choosing how to practise. Covers what research supports for anxiety, slide design and rehearsal, and what is overhyped.
+description: "Use this when preparing a talk, presentation or toast, managing speaking nerves, designing slides, deciding whether to cut filler words, or choosing how to practise. Covers what research supports for anxiety, slide design and rehearsal, and what is overhyped."
 ---
 
 # Evidence-Based Public Speaking

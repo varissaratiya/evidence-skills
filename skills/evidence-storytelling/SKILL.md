@@ -1,6 +1,6 @@
 ---
 name: evidence-storytelling
-description: Use this when deciding whether to tell a story or give data, in a talk, pitch, fundraising appeal, article or team message. Covers narrative persuasion, transportation, memory for stories, stories versus statistics, the identifiable-victim effect and when stories fail.
+description: "Use this when deciding whether to tell a story or give data, in a talk, pitch, fundraising appeal, article or team message. Covers narrative persuasion, transportation, memory for stories, stories versus statistics, the identifiable-victim effect and when stories fail."
 ---
 
 # Evidence-Based Storytelling

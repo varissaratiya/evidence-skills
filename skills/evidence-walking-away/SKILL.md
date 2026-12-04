@@ -1,6 +1,6 @@
 ---
 name: evidence-walking-away
-description: Use this when deciding whether to leave a deal, job offer, project, client, relationship or investment of time, or when you feel stuck because of what you have already put in. Covers alternatives, anchors, sunk cost, regret and quitting.
+description: "Use this when deciding whether to leave a deal, job offer, project, client, relationship or investment of time, or when you feel stuck because of what you have already put in. Covers alternatives, anchors, sunk cost, regret and quitting."
 ---
 
 # Walking Away: What The Evidence Says

@@ -1,6 +1,6 @@
 ---
 name: evidence-negotiation
-description: Use this when preparing or running any negotiation: opening offers, anchoring, trades across several issues, asking questions, trust, emotion, silence and deadlines. Based on meta-analyses and experiments; covers work, purchases, contracts, family and community.
+description: "Use this when preparing or running any negotiation: opening offers, anchoring, trades across several issues, asking questions, trust, emotion, silence and deadlines. Based on meta-analyses and experiments; covers work, purchases, contracts, family and community."
 ---
 
 # Evidence-Based Negotiation

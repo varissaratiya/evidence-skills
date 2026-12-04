@@ -8,7 +8,7 @@
 - A pooled analysis of 123 effects found men did better on average, with the gap shrinking with experience, range information and negotiating for others.
 - First offers help, and ambitious ones beat moderate ones but cause more impasses. Evidence for the average dollar gain from negotiating is missing, and many findings are from single platforms or US samples.
 
-Rating key as in the build spec. Sources checked through abstracts, repository pages and publisher pages.
+Rating key: see docs/methodology.md. Sources checked through abstracts, repository pages and publisher pages.
 
 ## Studies
 

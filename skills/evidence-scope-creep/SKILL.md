@@ -1,6 +1,6 @@
 ---
 name: evidence-scope-creep
-description: Use this when work, a favour or a commitment is growing beyond what was agreed, or before agreeing to something whose size you may be underestimating. Covers estimating, defining in and out, change requests and saying no to extras with customers, employers, partners or family.
+description: "Use this when work, a favour or a commitment is growing beyond what was agreed, or before agreeing to something whose size you may be underestimating. Covers estimating, defining in and out, change requests and saying no to extras with customers, employers, partners or family."
 ---
 
 # Scope Creep: What The Evidence Says

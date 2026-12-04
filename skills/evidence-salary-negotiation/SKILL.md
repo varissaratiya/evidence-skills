@@ -1,6 +1,6 @@
 ---
 name: evidence-salary-negotiation
-description: Use this when asking for a starting salary, a raise, a promotion or better terms: whether to negotiate, who to ask, what number to give, packages, and the research on gender, backlash and who actually gets more. For employees, candidates and managers.
+description: "Use this when asking for a starting salary, a raise, a promotion or better terms: whether to negotiate, who to ask, what number to give, packages, and the research on gender, backlash and who actually gets more. For employees, candidates and managers."
 ---
 
 # Evidence-Based Salary And Raise Negotiation

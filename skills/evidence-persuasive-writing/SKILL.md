@@ -1,6 +1,6 @@
 ---
 name: evidence-persuasive-writing
-description: Use this when writing an email, headline, letter, landing page or appeal that must be read and acted on, and you are choosing between gain and loss framing, simple versus fancy wording, length, or a call to action, or reading A/B test claims.
+description: "Use this when writing an email, headline, letter, landing page or appeal that must be read and acted on, and you are choosing between gain and loss framing, simple versus fancy wording, length, or a call to action, or reading A/B test claims."
 ---
 
 # Evidence-Based Persuasive Writing

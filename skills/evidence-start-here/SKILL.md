@@ -1,6 +1,6 @@
 ---
 name: evidence-start-here
-description: Use this when someone describes a conversation or decision at work or in life and it is unclear which evidence-* skill fits, or they ask which skill to use. Picks one skill and hands off. Makes no research claims itself.
+description: "Use this when someone describes a conversation or decision at work or in life and it is unclear which evidence-* skill fits, or they ask which skill to use. Picks one skill and hands off. Makes no research claims itself."
 ---
 
 # Evidence Skills: Start Here

@@ -1,6 +1,6 @@
 ---
 name: evidence-buyer-types
-description: Use this when tailoring a message, offer or conversation to someone's decision style or personality: customers, clients, hires, colleagues. Covers Big Five matching, need for cognition, maximizers, regulatory focus, and where DISC and MBTI are weak.
+description: "Use this when tailoring a message, offer or conversation to someone's decision style or personality: customers, clients, hires, colleagues. Covers Big Five matching, need for cognition, maximizers, regulatory focus, and where DISC and MBTI are weak."
 ---
 
 # Evidence: Buyer Types And Decision Styles

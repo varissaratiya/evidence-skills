@@ -1,6 +1,6 @@
 ---
 name: evidence-presence-status
-description: Use this when you want to come across as confident and credible in meetings, pitches, interviews or negotiations, or you are unsure about power posing, speaking pace, voice, body language or how much certainty to show. Covers influence routes, confidence versus accuracy, and overconfidence costs.
+description: "Use this when you want to come across as confident and credible in meetings, pitches, interviews or negotiations, or you are unsure about power posing, speaking pace, voice, body language or how much certainty to show. Covers influence routes, confidence versus accuracy, and overconfidence costs."
 ---
 
 # Presence And Status

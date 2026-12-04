@@ -1,6 +1,6 @@
 ---
 name: evidence-cold-outreach
-description: Use this when writing a first message to a stranger (email, DM, request for advice, intro, pitch, favor) and you want to know what research says about channel, ask size, personalization, reasons, gratitude and sequential-request tactics.
+description: "Use this when writing a first message to a stranger (email, DM, request for advice, intro, pitch, favor) and you want to know what research says about channel, ask size, personalization, reasons, gratitude and sequential-request tactics."
 ---
 
 # Evidence-Based Cold Outreach
