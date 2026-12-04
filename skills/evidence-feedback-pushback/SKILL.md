@@ -25,7 +25,7 @@ Feedback is not reliably helpful. A large meta-analysis (a study that pools many
 6. **For resistance, explore rather than push.** A meta-analysis of 48 trials looked at motivational interviewing, a collaborative style built on questions and listening. It gave a modest advantage (odds ratio 1.55) in medical settings. Example: "What worries you most about changing this?" [MODERATE: Lundahl 2013; medical settings]
 
 ## What The Evidence Does Not Support
-- The praise sandwich. Students believed sandwiches helped. But studies of 20 and 350 medical students found no sign they improved later performance. [WEAK support for the claim; the no-gain result itself is MODERATE: Parkes 2013]
+- The praise sandwich. Students believed sandwiches helped. Studies of 20 and 350 medical students found no sign they improved later performance. One experiment with 91 students on maths problems did find a gain, and its authors call it partial evidence. Overall the support is thin and mixed. [MIXED: Parkes 2013 found no gain (MODERATE); Prochazka 2020 found a gain (WEAK)]
 - A precise "magic" positivity ratio such as 2.9013 to 1. Critics challenged the math and called it unfounded. I did not verify other ratio claims. [WEAK: Brown 2013]
 - "Negative feedback always motivates change." The 360 degree study questions it directly. [MIXED: Brett 2001]
 - Strong claims that specific reactance techniques work. Reactance means pushing back when told what to do. I found a meta-analysis of it but could not read it.
@@ -44,7 +44,7 @@ Say what you really think and your actual standards. Do not claim belief you do 
 2. A teenager rejects a correction. Good answer: ask what is hard, give examples, avoid personal labels.
 3. You receive harsh, vague criticism. Good answer: ask for an instance, wait before deciding.
 4. A team resists a process change. Good answer: ask what worries them, explore before arguing.
-5. A manager wants the sandwich method. Good answer: say it has little performance evidence, focus on specifics.
+5. A manager wants the sandwich method. Good answer: say the performance evidence is thin and mixed, focus on specifics.
 
 ## One-Line Memory
 Point feedback at the task, state high standards with real belief, and respond to pushback with questions.

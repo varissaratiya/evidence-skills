@@ -4,13 +4,13 @@
 
 It's for anyone who talks to customers, clients, bosses or colleagues: freelancers, founders, managers, job seekers.
 
-## 7 popular tips the research doesn't back
+## 7 popular tips with weak or no research backing
 
 These come straight from the skills in this repo. Each one links to the skill that explains it.
 
 | The tip you've heard | What the research found | Skill |
 |---|---|---|
-| "Sandwich criticism between two compliments." | Two studies of medical students found no sign it improved their later performance, though the students believed it helped. | [feedback-pushback](skills/evidence-feedback-pushback) |
+| "Sandwich criticism between two compliments." | Students believed it helped. Two studies of medical students found no gain in later performance, and one small maths experiment found a gain. The evidence is thin and mixed. | [feedback-pushback](skills/evidence-feedback-pushback) |
 | "Aim for a magic 2.9 to 1 positivity ratio." | A published critique called the 2.9 figure unfounded. | [hard-conversations](skills/evidence-hard-conversations) |
 | "Fewer options sell more." | One pooled analysis of 50 experiments found the average effect close to zero. A second found it depends on context. | [proposals](skills/evidence-proposals) |
 | "Mirror their words to win the deal." | One study of behavioural mimicry found better outcomes. We found no replication. | [negotiation](skills/evidence-negotiation) |
@@ -39,6 +39,41 @@ cp -R evidence-skills/skills/* ~/.claude/skills/
 Not sure which skill fits? Ask for `evidence-start-here`. It asks about your situation, picks the right skill and hands off.
 
 Want just one? Copy that skill's folder instead, like `cp -R evidence-skills/skills/evidence-negotiation ~/.claude/skills/`. Then ask Claude about your situation in plain words, and the right skill loads.
+
+## How to use it
+
+You don't need to remember skill names. Describe your situation in plain words and Claude picks the matching skill from its description.
+
+Three ways to ask:
+
+1. **Just describe it.** "They offered less than I asked for. What do I say?"
+2. **Name the skill.** "Use evidence-negotiation. They offered less than I asked for." Naming it is the most reliable way, especially if you have many other skills installed, because Claude then doesn't have to choose between them.
+3. **Ask for help choosing.** "Use evidence-start-here: I got a low offer, which skill should I use?"
+
+If you installed through the plugin marketplace, a skill's full name starts with the plugin name, for example `/evidence-skills:evidence-negotiation`. If you copied the folders by hand, it is `/evidence-negotiation`.
+
+Give it the facts that matter: who it's with, what you want, what you've already said, and any deadline. The more real detail you give, the more specific the answer. Ask "what does the research say about this, and how strong is it?" to get the ratings and sources.
+
+### Sample questions to try
+
+| Situation | Ask |
+|---|---|
+| Low offer | "I got a job offer lower than I hoped. What does the research say about countering?" |
+| Raise | "How should I ask for a raise, and does giving a number first help?" |
+| Pricing | "A client says my price is too high. How do I respond?" |
+| Raising prices | "I want to raise prices for my current clients. How do I tell them?" |
+| Proposal | "Help me write a proposal. Should I offer one option or three?" |
+| Cold message | "Write a first message to someone I don't know. What works best, according to studies?" |
+| No reply | "They haven't replied in two weeks. How do I follow up without nagging?" |
+| Feedback | "I need to give a colleague tough feedback. Does the praise sandwich work?" |
+| Boundaries | "A client keeps adding work that wasn't agreed. How do I say no?" |
+| Ending | "I need to end a contract with a client. How do I do it fairly?" |
+| Story or data | "Should I use a story or statistics to persuade a doubtful audience?" |
+| Nerves | "I have a big talk next week and I'm anxious. What actually helps?" |
+| Pitch | "I'm pitching to funders. What does the research say about coming across as credible and prepared?" |
+| Interview | "How should I prepare for a job interview? What does the research say works?" |
+| Pressure | "A seller says the price expires today. How do I tell if it's a pressure tactic?" |
+| Doubt | "Check whether that tip is really backed by research: 'strike a power pose before you walk in.'" |
 
 ## See it work
 

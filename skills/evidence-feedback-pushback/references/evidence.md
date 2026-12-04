@@ -5,7 +5,7 @@
 - On average feedback helps, but about a third of feedback effects were negative, so it is a risk, not a gift.
 - Feedback had a medium effect in a big review of education studies, and the effect varied with what the feedback said.
 - In school experiments, critical feedback that stated high standards and belief in the student raised revisions and grades, most where trust was low. It is untested with adults at work.
-- Less favourable ratings brought doubts about their accuracy. Students believed the praise sandwich helped, but studies found no sign it improved later performance.
+- Less favourable ratings brought doubts about their accuracy. Students believed the praise sandwich helped. Two studies of medical students found no gain in later performance. One small maths experiment did find a gain, so the evidence is thin and mixed.
 - A listening-based counselling style (motivational interviewing) gives a modest edge with resistance, mostly in health care.
 
 Ratings: STRONG, MODERATE, MIXED, WEAK, PRACTICE.
@@ -19,6 +19,8 @@ Ratings: STRONG, MODERATE, MIXED, WEAK, PRACTICE.
 5. **Parkes, Abercrombie, McCarty (2013).** Advances in Health Sciences Education 18(3): "Feedback sandwiches affect perceptions but not performance". PMID 22581568. Design: two studies, N = 20 and N = 350 medical students. Found: students believed sandwiches helped; no evidence of better performance. Rating: MODERATE (honest null in one setting).
 6. **Brown, Sokal, Friedman (2013).** American Psychologist 68(9): "The complex dynamics of wishful thinking: the critical positivity ratio". Critical commentary. Found: the claimed ratio of 2.9013 lacks theoretical and empirical basis. Rating for the ratio claim: WEAK.
 7. **Lundahl, Moleni, Burke, Butters, Tollefson, Butler, Rollnick (2013).** Patient Education and Counseling 93(2): "Motivational interviewing in medical care settings". DOI: 10.1016/j.pec.2013.07.012 . Design: meta-analysis, 48 randomised trials, 9,618 participants. Found: odds ratio 1.55, modest but consistent. Medical settings. Rating: MODERATE.
+
+8. **Prochazka, Ovcari, Durinik (2020).** Learning and Motivation 71. "Sandwich feedback: The empirical evidence of its effectiveness." DOI: 10.1016/j.lmot.2020.101649. Design: randomized experiment, 91 university students solving maths problems, three groups (corrective feedback, the same feedback between two general positive statements, no feedback). Found: the sandwich group spent more time preparing and solved more problems in the second set than either other group. The authors call this partial evidence: one condition (computer-written feedback on a maths test), with replication needed, and it is unclear whether the order or just the positive statements caused the effect. Rating: WEAK (one small experiment; abstract read via Semantic Scholar).
 
 ## Open questions
 - Does wise feedback work with adult colleagues? Not tested in what I read.
