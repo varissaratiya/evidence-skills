@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "31 research-backed skills for negotiation, pricing, hard conversations, boundaries, pitching and interviews. Every claim is cited and rated by strength of evidence.",
   "author": { "name": "VTIE" },
-  "homepage": "https://github.com/VTIE/evidence-skills",
-  "repository": "https://github.com/VTIE/evidence-skills",
+  "homepage": "https://github.com/varissaratiya/evidence-skills",
+  "repository": "https://github.com/varissaratiya/evidence-skills",
   "license": "MIT",
   "keywords": ["negotiation", "persuasion", "communication", "evidence-based", "behavioral-science"]
 }

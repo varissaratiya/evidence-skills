@@ -25,14 +25,14 @@ Also covered: why MBTI and DISC have little independent support ([buyer-types](s
 In Claude Code, add this repo as a marketplace and install it:
 
 ```
-/plugin marketplace add VTIE/evidence-skills
+/plugin marketplace add varissaratiya/evidence-skills
 /plugin install evidence-skills@evidence-skills
 ```
 
 Or copy the skills by hand:
 
 ```bash
-git clone https://github.com/VTIE/evidence-skills.git
+git clone https://github.com/varissaratiya/evidence-skills.git
 cp -R evidence-skills/skills/* ~/.claude/skills/
 ```
 
